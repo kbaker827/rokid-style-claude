@@ -1,5 +1,7 @@
 # Rokid Style Claude
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Audio-first Claude assistant for Rokid AI Glasses Style.
 
 This Android/Kotlin port removes the iOS helper and HUD output from the original Rokid Claude app. It runs as a foreground microphone service, listens for speech, sends the prompt to Anthropic Messages API, and reads the response aloud with Android TextToSpeech.
